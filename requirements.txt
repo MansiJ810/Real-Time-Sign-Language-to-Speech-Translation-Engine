@@ -1,0 +1,15 @@
+# Core (needed for everything)
+tensorflow
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Web app + translation + speech
+streamlit
+gTTS
+deep-translator
+
+# OPTIONAL offline voice for the desktop script (install separately):
+#   pip install pyttsx3
