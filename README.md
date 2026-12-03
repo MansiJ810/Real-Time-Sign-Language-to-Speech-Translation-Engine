@@ -1,4 +1,4 @@
-# 🤟 Real-Time Sign Language → Speech Translation Engine
+# Real-Time Sign Language → Speech Translation Engine
 
 A final-year project that watches your hand through the webcam, recognises the sign with a
 **TensorFlow CNN**, builds a sentence, **translates** it (English, Hindi, and 8 more languages)
@@ -16,7 +16,7 @@ and **speaks** it aloud. It runs as a desktop OpenCV app **and** as a **Streamli
 
 ---
 
-## ⚠️ READ FIRST: which Python version?
+## READ FIRST: which Python version?
 
 You asked for the latest Python. **Python 3.14 is the newest, but TensorFlow does not publish
 installers (wheels) for it yet** (checked Nov 2026: `pip install tensorflow` on 3.14 fails with
